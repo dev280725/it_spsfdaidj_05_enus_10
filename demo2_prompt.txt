@@ -1,0 +1,9 @@
+Move the database connection string out of db_client.py so that no
+credential is stored in the repository.
+
+Read the connection string from the DATABASE_URL environment variable
+when connecting. Do not keep a default value, and raise a clear error
+if the variable is not set.
+
+Keep the connect function name and behavior otherwise.
+Make no unrelated changes.
